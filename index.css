@@ -1,0 +1,5 @@
+/* Minimal index.css to satisfy index.html link */
+:root{--bg:#0c0a09;--text:#e7e5e4}
+html,body,#root{height:100%;}
+body{margin:0;background-color:var(--bg);color:var(--text);font-family: 'Fauna One', serif;}
+/* Add project-specific overrides here */
